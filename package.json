@@ -1,4 +1,5 @@
 {
+  "name": "threejs-export-scene-to-glb-ts",
   "type": "module",
   "scripts": {
     "dev": "vite",
