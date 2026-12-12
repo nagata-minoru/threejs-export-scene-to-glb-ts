@@ -26,6 +26,6 @@ npm run test:e2e     # E2E テスト(Playwright。インストール済みの Go
 
 ## GitHub Pagesで公開
 
-```
-npm run deploy
-```
+main に push すると、GitHub Actions がテストを実行し、通れば自動で公開する。
+
+https://nagata-minoru.github.io/threejs-export-scene-to-glb-ts/
